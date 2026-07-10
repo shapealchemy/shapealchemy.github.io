@@ -36,7 +36,7 @@ export function Navbar() {
             href="#contact"
             className="rounded-md border border-primary/40 px-4 py-2 text-sm font-semibold text-primary transition-all hover:bg-primary hover:text-primary-foreground hover:shadow-gold-glow"
           >
-            Get a Free Quote
+            START A PROJECT
           </a>
         </div>
 
@@ -68,7 +68,7 @@ export function Navbar() {
             onClick={() => setOpen(false)}
             className="mt-2 block rounded-md border border-primary/40 px-4 py-3 text-center text-sm font-semibold text-primary"
           >
-            Get a Free Quote
+            START A PROJECT
           </a>
         </div>
       )}
