@@ -22,7 +22,7 @@ const services = [
   },
   {
     icon: Sparkles,
-    title: "AI Photo Upscaling",
+    title: "Photo Upscaling",
     description:
       "Enhancing image resolution and quality for print and digital media. Crisp, gallery-grade results every time.",
   },
