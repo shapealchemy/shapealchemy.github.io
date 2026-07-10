@@ -57,7 +57,7 @@ export function Contact() {
           </h2>
           <p className="mt-6 max-w-md leading-relaxed text-muted-foreground">
             Whether you're launching a single listing or building a full property brand, we'd love to hear about it.
-            Tell us about your project and we'll get back to you with a free quote within 24 hours.
+            Tell us about your project and we'll get back to you&nbsp; within 24 hours.
           </p>
 
           <a
