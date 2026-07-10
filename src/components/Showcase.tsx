@@ -5,9 +5,10 @@ import mockupMotion from "@/assets/mockup-motion.jpg";
 import mockupUpscale from "@/assets/mockup-upscale.jpg";
 import mockupLand from "@/assets/mockup-land.jpg";
 import mockupSocial from "@/assets/mockup-social.jpg";
+import houseForRentFlyer from "@/assets/house-for-rent-flyer.png.asset.json";
 
 const previews = [
-  { image: mockupResidential, title: "Residential Concept", category: "Flyer & Brochure", w: 768, h: 1024 },
+  { image: mockupResidential, title: "Residential Concept", category: "Flyer & Brochure", w: 768, h: 1024, flyer: houseForRentFlyer.url },
   { image: mockupCommercial, title: "Commercial Layout", category: "Presentation Design", w: 1024, h: 768 },
   { image: mockupMotion, title: "Social Animation", category: "Motion Graphics", w: 768, h: 1024 },
   { image: mockupLand, title: "Land Plot Study", category: "Cartographic Design", w: 1024, h: 768 },
