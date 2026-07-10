@@ -12,7 +12,7 @@ const previews = [
   { image: mockupResidential, title: "Residential Concept", category: "Flyer & Brochure", w: 768, h: 1024, flyer: houseForRentFlyer.url },
   { image: mockupCommercial, title: "Commercial Layout", category: "Presentation Design", w: 1024, h: 768 },
   { image: mockupMotion, title: "Social Animation", category: "Motion Graphics", w: 768, h: 1024 },
-  { image: mockupLand, title: "Land Plot Study", category: "Cartographic Design", w: 1024, h: 768 },
+  { image: mockupLand, title: "Land Plot Study", category: "Cartographic Design", w: 1024, h: 768, flyer: landPlotFlyer.url },
   { image: mockupSocial, title: "Story Template", category: "Social Media Kit", w: 768, h: 1024 },
   { image: mockupUpscale, title: "Resolution Alchemy", category: "AI Photo Upscaling", w: 1024, h: 768 },
 ];
