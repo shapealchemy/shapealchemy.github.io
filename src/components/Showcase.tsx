@@ -56,9 +56,8 @@ export function Showcase() {
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-background/95 via-background/20 to-transparent" />
 
-                <span className="animate-badge-pulse absolute right-4 top-4 rounded-full border border-primary/50 bg-background/80 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-primary backdrop-blur-sm">
-                  Coming Soon
-                </span>
+                {/* Coming Soon badge removed */}
+
               </div>
 
               <figcaption className="absolute inset-x-0 bottom-0 p-6">
