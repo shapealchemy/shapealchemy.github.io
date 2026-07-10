@@ -6,6 +6,7 @@ import mockupUpscale from "@/assets/mockup-upscale.jpg";
 import mockupLand from "@/assets/mockup-land.jpg";
 import mockupSocial from "@/assets/mockup-social.jpg";
 import houseForRentFlyer from "@/assets/house-for-rent-flyer.png.asset.json";
+import landPlotFlyer from "@/assets/land-plot-flyer.png.asset.json";
 
 const previews = [
   { image: mockupResidential, title: "Residential Concept", category: "Flyer & Brochure", w: 768, h: 1024, flyer: houseForRentFlyer.url },
