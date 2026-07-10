@@ -29,13 +29,20 @@ export function Contact() {
     setErrors({});
     setStatus("sending");
 
-    const { error } = await supabase.from("contact_submissions").insert(result.data);
-    if (error) {
-      console.error("Contact submission failed:", error.message);
-      setStatus("error");
-    } else {
+    try {
+      await fetch(
+        "https://script.google.com/macros/s/AKfycby71DEfLhlc3knsHOajqTfX5mHTpShhRVCz14-EH-8kmlPyP-UDi1N1kHOl3NcpLW74/exec",
+        {
+          method: "POST",
+          headers: { "Content-Type": "text/plain" },
+          body: JSON.stringify({ tab: "contact", fields: result.data }),
+        },
+      );
       setStatus("sent");
       setForm({ name: "", email: "", message: "" });
+    } catch (error) {
+      console.error("Contact submission failed:", error);
+      setStatus("error");
     }
   };
 
