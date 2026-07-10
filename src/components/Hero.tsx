@@ -65,7 +65,7 @@ export function Hero() {
             href="#contact"
             className="inline-flex items-center gap-2 rounded-md bg-primary px-8 py-4 text-sm font-semibold uppercase tracking-wider text-primary-foreground transition-all hover:shadow-gold-glow hover:brightness-110"
           >
-            Get a Free Quote
+            START A PROJECT
             <span aria-hidden="true">→</span>
           </a>
         </motion.div>
