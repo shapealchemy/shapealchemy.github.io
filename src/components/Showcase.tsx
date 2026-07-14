@@ -14,7 +14,7 @@ const previews = [
   { image: mockupMotion, title: "Social Animation", category: "Motion Graphics", w: 768, h: 1024 },
   { image: landPlotFlyer.url, title: "Land Plot Study", category: "Cartographic Design", w: 1024, h: 768 },
   { image: mockupSocial, title: "Story Template", category: "Social Media Kit", w: 768, h: 1024 },
-  { image: mockupUpscale, title: "Resolution Alchemy", category: "AI Photo Upscaling", w: 1024, h: 768 },
+  { image: mockupUpscale, title: "Resolution Alchemy", category: "\u00a0PHOTO UPSCALING", w: 1024, h: 768 },
 ];
 
 export function Showcase() {
