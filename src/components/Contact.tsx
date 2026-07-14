@@ -67,25 +67,27 @@ export function Contact() {
             Tell us about your project and we'll get back to you&nbsp; within 24 hours.
           </p>
 
-          <a
-            href="https://www.linkedin.com/in/shape-alchemy-7038aa410"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="mt-8 inline-flex items-center gap-3 rounded-md border border-border bg-card px-5 py-3 text-sm font-medium transition-all hover:border-primary/40 hover:text-primary"
-          >
-            <Linkedin className="h-4 w-4" />
-            Connect on LinkedIn
-          </a>
+          <div className="mt-8 flex flex-col items-start gap-4">
+            <a
+              href="https://www.linkedin.com/in/shape-alchemy-7038aa410"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-3 rounded-md border border-border bg-card px-5 py-3 text-sm font-medium transition-all hover:border-primary/40 hover:text-primary"
+            >
+              <Linkedin className="h-4 w-4" />
+              Connect on LinkedIn
+            </a>
 
-          <a
-            href="https://www.instagram.com/alchemyshape?igsh=NWd4bXRvN3h1YWMw&utm_source=qr"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="mt-4 inline-flex items-center gap-3 rounded-md border border-border bg-card px-5 py-3 text-sm font-medium transition-all hover:border-primary/40 hover:text-primary"
-          >
-            <Instagram className="h-4 w-4" />
-            See Our Work
-          </a>
+            <a
+              href="https://www.instagram.com/alchemyshape?igsh=NWd4bXRvN3h1YWMw&utm_source=qr"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-3 rounded-md border border-border bg-card px-5 py-3 text-sm font-medium transition-all hover:border-primary/40 hover:text-primary"
+            >
+              <Instagram className="h-4 w-4" />
+              See Our Work
+            </a>
+          </div>
         </motion.div>
 
         <motion.div
