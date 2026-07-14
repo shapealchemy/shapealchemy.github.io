@@ -35,7 +35,7 @@ export function Showcase() {
           </p>
         </motion.div>
 
-        <div className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-2">
           {previews.map((p, i) => (
             <motion.figure
               key={p.title}
