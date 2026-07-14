@@ -10,7 +10,7 @@ import landPlotFlyer from "@/assets/land-plot-flyer.png.asset.json";
 
 const previews = [
   { image: houseForRentFlyer.url, title: "Residential Concept", category: "Flyer & Brochure", w: 768, h: 1024 },
-  { image: mockupCommercial, title: "Commercial Layout", category: "Presentation Design", w: 1024, h: 768 },
+  { image: mockupCommercial, title: "\n", category: "\n", w: 1024, h: 768 },
   { image: mockupMotion, title: "Social Animation", category: "Motion Graphics", w: 768, h: 1024 },
   { image: landPlotFlyer.url, title: "Site Plan Graphic", category: "Cartographic Design", w: 1024, h: 768 },
   { image: mockupSocial, title: "Marketing Template", category: "Social Media Kit", w: 768, h: 1024 },
