@@ -10,10 +10,8 @@ import landPlotFlyer from "@/assets/land-plot-flyer.png.asset.json";
 
 const previews = [
   { image: houseForRentFlyer.url, title: "Residential Concept", category: "Flyer & Brochure", w: 768, h: 1024 },
-  { image: mockupCommercial, title: "", category: "", w: 1024, h: 768 },
   { image: mockupMotion, title: "Social Animation", category: "Motion Graphics", w: 768, h: 1024 },
   { image: landPlotFlyer.url, title: "Land Plot Study", category: "Cartographic Design", w: 1024, h: 768 },
-  { image: mockupSocial, title: "", category: "", w: 768, h: 1024 },
   { image: mockupUpscale, title: "Resolution Alchemy", category: "AI Photo Upscaling", w: 1024, h: 768 },
 ];
 
@@ -37,7 +35,7 @@ export function Showcase() {
           </p>
         </motion.div>
 
-        <div className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-2">
           {previews.map((p, i) => (
             <motion.figure
               key={p.title}
