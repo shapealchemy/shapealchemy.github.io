@@ -68,7 +68,7 @@ export function Contact() {
           </p>
 
           <a
-            href="https://www.linkedin.com/in/shape-alchemy-7038aa410/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BD1uAmekFQsG7zVCVFNdMrA%3D%3D"
+            href="https://www.linkedin.com/company/shape-alchemy"
             target="_blank"
             rel="noopener noreferrer"
             className="mt-8 inline-flex items-center gap-3 rounded-md border border-border bg-card px-5 py-3 text-sm font-medium transition-all hover:border-primary/40 hover:text-primary"
