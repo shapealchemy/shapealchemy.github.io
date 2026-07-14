@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
 import { z } from "zod";
-import { Linkedin, Send, CheckCircle2 } from "lucide-react";
+import { Linkedin, Instagram, Send, CheckCircle2 } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
 
 const contactSchema = z.object({
@@ -75,6 +75,16 @@ export function Contact() {
           >
             <Linkedin className="h-4 w-4" />
             Connect on LinkedIn
+          </a>
+
+          <a
+            href="https://www.instagram.com/alchemyshape?igsh=NWd4bXRvN3h1YWMw&utm_source=qr"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-4 inline-flex items-center gap-3 rounded-md border border-border bg-card px-5 py-3 text-sm font-medium transition-all hover:border-primary/40 hover:text-primary"
+          >
+            <Instagram className="h-4 w-4" />
+            See Our Work
           </a>
         </motion.div>
 
