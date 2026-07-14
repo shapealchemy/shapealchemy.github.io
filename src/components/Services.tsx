@@ -44,7 +44,7 @@ export function Services() {
             A Catalog of <span className="text-gradient-gold italic">Capabilities</span>
           </h2>
           <p className="mt-4 text-muted-foreground">
-            From print ready brochures to scroll stopping motion&nbsp; everything a modern property brand needs.
+            From print-ready brochures to scroll-stopping motion, everything a modern property brand needs.
           </p>
         </motion.div>
 
