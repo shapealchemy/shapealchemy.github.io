@@ -3,6 +3,7 @@ import mockupResidential from "@/assets/mockup-residential.jpg";
 import mockupCommercial from "@/assets/mockup-commercial.jpg";
 import mockupMotion from "@/assets/mockup-motion.jpg";
 import mockupUpscale from "@/assets/mockup-upscale.jpg";
+import photoUpscaling from "@/assets/photo-upscaling.png.asset.json";
 import mockupLand from "@/assets/mockup-land.jpg";
 import mockupSocial from "@/assets/mockup-social.jpg";
 import houseweb from "@/assets/houseweb.png.asset.json";
