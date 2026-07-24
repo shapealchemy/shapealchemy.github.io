@@ -8,13 +8,14 @@ import mockupSocial from "@/assets/mockup-social.jpg";
 import houseweb from "@/assets/houseweb.png.asset.json";
 import landPlotFlyer from "@/assets/land-plot-flyer.png.asset.json";
 import socialAnimation from "@/assets/social-animation.mp4.asset.json";
+import sitePlanGraphics from "@/assets/site-plan-graphics.png.asset.json";
 
 type Preview = { title: string; category: string; w: number; h: number; image?: string; video?: string };
 
 const previews: Preview[] = [
   { image: houseweb.url, title: "Residential Concept", category: "Flyer & Brochure", w: 768, h: 1024 },
   { video: socialAnimation.url, title: "Social Animation", category: "Motion Graphics", w: 768, h: 1024 },
-  { image: landPlotFlyer.url, title: "Site Plan Graphics", category: "COMMERCIAL & LAND DESIGN", w: 1024, h: 768 },
+  { image: sitePlanGraphics.url, title: "Site Plan Graphics", category: "COMMERCIAL & LAND DESIGN", w: 1024, h: 768 },
   { image: mockupUpscale, title: "Resolution Alchemy", category: "\u00a0PHOTO UPSCALING", w: 1024, h: 768 },
 ];
 
