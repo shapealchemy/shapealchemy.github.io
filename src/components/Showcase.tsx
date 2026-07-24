@@ -8,6 +8,7 @@ import mockupSocial from "@/assets/mockup-social.jpg";
 import houseweb from "@/assets/houseweb.png.asset.json";
 import landPlotFlyer from "@/assets/land-plot-flyer.png.asset.json";
 import socialAnimation from "@/assets/social-animation.mp4.asset.json";
+import sitePlanGraphics from "@/assets/site-plan-graphics.png.asset.json";
 
 type Preview = { title: string; category: string; w: number; h: number; image?: string; video?: string };
 
