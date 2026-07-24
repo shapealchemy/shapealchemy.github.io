@@ -9,7 +9,9 @@ import houseForRentFlyer from "@/assets/house-for-rent-flyer.png.asset.json";
 import landPlotFlyer from "@/assets/land-plot-flyer.png.asset.json";
 import socialAnimation from "@/assets/social-animation.mp4.asset.json";
 
-const previews = [
+type Preview = { title: string; category: string; w: number; h: number; image?: string; video?: string };
+
+const previews: Preview[] = [
   { image: houseForRentFlyer.url, title: "Residential Concept", category: "Flyer & Brochure", w: 768, h: 1024 },
   { video: socialAnimation.url, title: "Social Animation", category: "Motion Graphics", w: 768, h: 1024 },
   { image: landPlotFlyer.url, title: "Site Plan Graphics", category: "COMMERCIAL & LAND DESIGN", w: 1024, h: 768 },
