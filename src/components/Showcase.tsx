@@ -7,10 +7,13 @@ import mockupLand from "@/assets/mockup-land.jpg";
 import mockupSocial from "@/assets/mockup-social.jpg";
 import houseForRentFlyer from "@/assets/house-for-rent-flyer.png.asset.json";
 import landPlotFlyer from "@/assets/land-plot-flyer.png.asset.json";
+import socialAnimation from "@/assets/social-animation.mp4.asset.json";
 
-const previews = [
+type Preview = { title: string; category: string; w: number; h: number; image?: string; video?: string };
+
+const previews: Preview[] = [
   { image: houseForRentFlyer.url, title: "Residential Concept", category: "Flyer & Brochure", w: 768, h: 1024 },
-  { image: mockupMotion, title: "Social Animation", category: "Motion Graphics", w: 768, h: 1024 },
+  { video: socialAnimation.url, title: "Social Animation", category: "Motion Graphics", w: 768, h: 1024 },
   { image: landPlotFlyer.url, title: "Site Plan Graphics", category: "COMMERCIAL & LAND DESIGN", w: 1024, h: 768 },
   { image: mockupUpscale, title: "Resolution Alchemy", category: "\u00a0PHOTO UPSCALING", w: 1024, h: 768 },
 ];
@@ -46,14 +49,28 @@ export function Showcase() {
               className="group relative overflow-hidden rounded-xl border border-border bg-card shadow-card-elevated"
             >
               <div className="relative aspect-[4/5] overflow-hidden">
-                <img
-                  src={p.image}
-                  alt={`${p.title} — work-in-progress style preview`}
-                  loading="lazy"
-                  width={p.w}
-                  height={p.h}
-                  className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
-                />
+                {"video" in p && p.video ? (
+                  <video
+                    src={p.video}
+                    autoPlay
+                    loop
+                    muted
+                    playsInline
+                    preload="metadata"
+                    width={p.w}
+                    height={p.h}
+                    className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                  />
+                ) : (
+                  <img
+                    src={p.image}
+                    alt={`${p.title} — work-in-progress style preview`}
+                    loading="lazy"
+                    width={p.w}
+                    height={p.h}
+                    className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                  />
+                )}
                 <div className="absolute inset-0 bg-gradient-to-t from-background/95 via-background/20 to-transparent" />
 
                 {/* Coming Soon badge removed */}
