@@ -47,14 +47,28 @@ export function Showcase() {
               className="group relative overflow-hidden rounded-xl border border-border bg-card shadow-card-elevated"
             >
               <div className="relative aspect-[4/5] overflow-hidden">
-                <img
-                  src={p.image}
-                  alt={`${p.title} — work-in-progress style preview`}
-                  loading="lazy"
-                  width={p.w}
-                  height={p.h}
-                  className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
-                />
+                {"video" in p && p.video ? (
+                  <video
+                    src={p.video}
+                    autoPlay
+                    loop
+                    muted
+                    playsInline
+                    preload="metadata"
+                    width={p.w}
+                    height={p.h}
+                    className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                  />
+                ) : (
+                  <img
+                    src={p.image}
+                    alt={`${p.title} — work-in-progress style preview`}
+                    loading="lazy"
+                    width={p.w}
+                    height={p.h}
+                    className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                  />
+                )}
                 <div className="absolute inset-0 bg-gradient-to-t from-background/95 via-background/20 to-transparent" />
 
                 {/* Coming Soon badge removed */}
